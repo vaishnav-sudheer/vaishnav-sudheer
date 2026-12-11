@@ -87,7 +87,7 @@ June 2026
 
 🤝 Connect With Me
 
-- LinkedIn: "Vaishnav Sudheer Mullappilly" (https://www.linkedin.com/in/vaishnav-sudheer-mullappilly-5808ab423/)
+- LinkedIn: [Vaishnav Sudheer Mullappilly](https://www.linkedin.com/in/vaishnavsudheermullappilly)
 - GitHub: "vaishnav-sudheer" (https://github.com/vaishnav-sudheer)
 
 ---
